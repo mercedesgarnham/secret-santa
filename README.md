@@ -12,3 +12,7 @@ Permite cargar participantes, especificar restricciones (por ejemplo, personas q
 - Soporta restricciones entre participantes (pares prohibidos).
 
 - Genera asignaciones válidas sin repetir ni violar restricciones.
+
+# Uso:
+
+Ingresar a [https://sorteo-de-navidad.streamlit.app/](https://sorteo-de-navidad.streamlit.app/)
